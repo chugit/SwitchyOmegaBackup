@@ -1,3 +1,5 @@
+
+
 [ZeroOmega](https://github.com/zero-peak/ZeroOmega "zero-peak/ZeroOmega") 是 [SwitchyOmega](https://github.com/FelisCatus/SwitchyOmega "FelisCatus/SwitchyOmega") 的一个更新分支，其界面和使用方式与 SwitchyOmega 相同。原代理插件 SwitchyOmega 不兼容 manifest V3，故不再使用。
 
 浏览器插件 ZeroOmega 的配置备份，支持三种情景模式，规则列表网址可自动更新。
@@ -40,7 +42,7 @@ https://raw.githubusercontent.com/chugit/SwitchyOmegaBackup/main/OmegaOptions.ba
 https://gitee.com/chugit2024/SwitchyOmegaBackup/raw/main/OmegaOptions.bak
 ```
 
-③（备选）若在线恢复不成功，可从 [github](https://github.com/chugit/SwitchyOmegaBackup/blob/main/OmegaOptions.bak) 或 [gitee](https://gitee.com/chugit2024/SwitchyOmegaBackup/raw/main/OmegaOptions.bak) 下载备份文件 OmegaOptions.bak，然后点击 "从备份文件恢复" 加载该文件。
+③（备选）若在线恢复不成功，可从 [github](https://raw.githubusercontent.com/chugit/SwitchyOmegaBackup/main/OmegaOptions.bak) 或 [gitee](https://gitee.com/chugit2024/SwitchyOmegaBackup/raw/main/OmegaOptions.bak) 下载备份文件 OmegaOptions.bak，然后点击 "从备份文件恢复" 加载该文件。
 
 ## 修改 *GFWed* 参数
 
